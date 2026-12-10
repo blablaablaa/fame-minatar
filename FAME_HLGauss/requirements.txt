@@ -1,0 +1,8 @@
+# PyTorch is installed separately by setup_env.sh using its official wheel index.
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.2
+pandas==2.2.3
+gym==0.26.2
+tqdm==4.67.1
+cloudpickle==3.1.1

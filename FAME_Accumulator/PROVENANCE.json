@@ -1,0 +1,26 @@
+{
+  "upstream": "https://github.com/datake/FAME",
+  "commit": "d16f006102d2783b483aac6a350835eb4bd051b9",
+  "paper": "https://arxiv.org/abs/2603.00903",
+  "base_notebook": "fame_task_specific_td_scaling.ipynb",
+  "base_notebook_sha256": "1ea38261b4a7c0af2afcd462bf9fa15c6b5d7157e2c8820301407829db4bf405",
+  "vendor_files_sha256": {
+    "vendor/minatar/CL_envs.py": "23011b901bb02e6ec24205d89ce5d6774cabf378f337ce7e6729b8d359bfc603",
+    "vendor/minatar/breakout.py": "4c2c56563a6548d011652e3a68f59802ea7c05dd05f15bbf5cbf10e830186e5a",
+    "vendor/minatar/environment.py": "3d3310bc509e41b8063a28f68b8ec981d42278c08f7b905a9a55e95382376244",
+    "vendor/minatar/freeway.py": "e1bfb5e4b82666360262726de6dad70727953862e261d1467e743c64c78ddbe9",
+    "vendor/minatar/gym_wrapper.py": "1fa076c3e68ddf86066fa5d96c62620506feb44b610f7ac8c26caa484310beb9",
+    "vendor/minatar/space_invaders.py": "6e7a87e245de256249862004880809fae3b710be0ffe422229793dfe1412a573"
+  },
+  "extension": "FAME_Accumulator",
+  "extension_version": "2026-11-25-v1",
+  "extension_sources": [
+    "https://arxiv.org/pdf/2502.15280",
+    "https://arxiv.org/pdf/2403.03950"
+  ],
+  "experiment_defaults": {
+    "value_loss": "mse",
+    "estimator": "forward_accumulator",
+    "floor": 0.1
+  }
+}

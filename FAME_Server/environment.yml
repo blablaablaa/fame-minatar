@@ -1,0 +1,9 @@
+name: fame_td
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - setuptools
+  - wheel
+# setup_env.sh installs the PyTorch wheel and requirements.txt after creating this environment.
